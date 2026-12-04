@@ -7,6 +7,7 @@ annees_short:
 annees_long:
   2026-2027
 danses:
+  - Shadow
   - Taste Me
   - Kingdom of Fear
   - Letter's Soldier
