@@ -52,9 +52,9 @@ Voir également notre [groupe Facebook](https://www.facebook.com/groups/76972804
   [Country RN 10](https://www.facebook.com/profile.php?id=100070299692045), avec
   workshops animés par [Isabelle Dréau](https://www.copperknob.co.uk/choreographer/P4J5Y3N/isabelle-dreau) et [Chrystel Arréou](https://www.copperknob.co.uk/fr/choreographer/4CB5S3H/chrystel-arreou)
 
-- Samedi 27 février : Workshop animé par Chrystel Arréou, et Bal à Ormoy, organisés par CLD spirits, [l'affiche](https://www.facebook.com/photo/?fbid=122180827484986304&set=a.122110826504986304)
+- Samedi 27 février : Workshop animé par Chrystel Arréou, et Bal à Ormoy, organisés par CLD spirits, [l'affiche](https://www.facebook.com/photo/?fbid=122180827484986304&set=a.122110826504986304) et le [bulletin d'inscription](https://www.facebook.com/photo?fbid=122188614986986304&set=pcb.122188615292986304) ou bien inscription sur [HelloAsso](https://www.helloasso.com/associations/country-line-dance-spirits/evenements/workshop-et-bal-avec-chrystel-arreou-27-fevrier-2027)
 
-- Dimanche 7 février : Bal RN 10 à Montigny-le-Bretonneux, [l'affiche]()
+- Dimanche 7 février : Bal RN 10 à Montigny-le-Bretonneux, [l'affiche](https://www.facebook.com/photo/?fbid=1894239538410863&set=a.133018694532965)
 
 - Dimanche 20 décembre : Repas et Danse au Buffalo Grill de Plaisir
 [l'affiche](https://www.facebook.com/photo/?fbid=1188599366826709&set=a.216639887356000)
