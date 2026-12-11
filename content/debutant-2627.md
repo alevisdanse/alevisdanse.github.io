@@ -7,6 +7,7 @@ annees_short:
 annees_long:
   2026-2027
 danses:
+  - Kane's Boots
   - Two Shots of Bourbon
   - Country Tightrope
   - Done For

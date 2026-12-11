@@ -7,6 +7,7 @@ annees_short:
 annees_long:
   2026-2027
 danses:
+  - Some Cowboy for 2
   - No More Flowers for 2
   - Rumba Stroll
   - All Night Longer for 2
