@@ -11,6 +11,7 @@ Cette page est réservée à l'administration du site. Si vous êtes venu par ha
 ## Autres pages admin
 
 * [Logothèque](/logotheque/)
+* [Photothèque](/phototheque/)
 
 ## Notes techniques
 
